@@ -4,12 +4,11 @@ function CountryCard({ country }) {
   return (
     <div className="card">
       <img
-        src={country.flag}
-        alt={country.name}
+        src={country.png}
+        alt={country.common}
         className="flag"
       />
-      <h3>{country.name}</h3>
-      
+      <h3>{country.common}</h3>
     </div>
   );
 }
